@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-11-30
+
+### Added
+
+- Exit signals for every platform track, following each station's track layout from OpenStreetMap. Each signal only turns green for the train departing from its own track.
+- The departure sequence on the single-train map: semboyan 40 from the station master (PPKA), semboyan 41 from the conductor, then semboyan 35 from the driver.
+
+### Changed
+
+- Exit signals stay red while a train is stopped at the station and clear about a minute before its scheduled departure, instead of turning green as soon as a train enters the station.
+
+### Fixed
+
+- Station signal lamps that did not appear on the map are shown again.
+- Trains stopped on a platform track at large stations (such as Jatinegara) no longer appear to cross the other tracks diagonally: every platform track and its switches are now drawn.
+
 ## [1.0.0] - 2026-11-30
 
 ### Added

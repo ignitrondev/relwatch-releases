@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-11-30
+
+### Added
+
+- Live positions for every GAPEKA 2026 train start on 1 December 2026 at 00:00 WIB, covering Java, North Sumatra, West Sumatra and South Sumatra.
+- Trains in Sumatra now show their real formation from GAPEKA (number and type of coaches or wagons, locomotive series and locomotive duty) instead of an estimate.
+
+### Fixed
+
+- Station distances and elevations in Sumatra, so positions and speeds of freight trains in South Sumatra and of trains around Rantau Prapat are more accurate.
+
 ## [1.0.0-rc.11] - 2026-11-27
 
 ### Added

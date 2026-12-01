@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-01
+
+### Added
+
+- Report unscheduled trains (inspection trains, KLB, light engines) from the megaphone button on the map. You can add the unit, the KLB number, the relation and the direction it was heading. You must be within 300 m of a station.
+- Reported trains appear on the map for 2 hours: the last sighting, the stations it passed, and an estimated position on the next section once two reports give its direction and speed. Tap one for details or to report it too.
+- Correct or withdraw your own report within 2 hours. The details shown for a train follow what most reporters entered, so a single typo does not stick.
+
 ## [1.3.0] - 2026-11-30
 
 ### Added

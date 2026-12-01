@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.2] - 2026-12-01
+
+### Added
+
+- **In-App APK Updater**: download, verify SHA-256 checksum, and install new Relwatch releases directly from the About screen using Android \`PackageInstaller\` without manually opening a browser or locating APK files.
+
+### Fixed
+
+- **Device Attestation Compatibility (`relwatch-node-v0.3.8`)**: older Android devices with expired OEM factory intermediate attestation certificates are now accepted as \`Trust::Limited\` as long as the chain validates against pinned Google Attestation Roots, passes revocation checks, and matches the official Relwatch release signer.
+
 ## [1.3.1] - 2026-12-01
 
 ### Added

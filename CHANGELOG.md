@@ -7,6 +7,93 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-04
+
+### Fixed
+
+- Prameks and Kedung Sepur loco duty can be reported: in GAPEKA 2026 they are hauled by a CC 201, not self-propelled.
+
+### Changed
+
+- Freight trains are shown on the map by default; the filter still hides them.
+
+## [1.5.0] - 2026-12-03
+
+### Added
+
+- Real-time BMKG earthquake info on the home screen, with an automatic warning of a possible unscheduled stop (BLB) for track inspection after an M ≥ 4.5 earthquake in Java or Sumatra.
+- Live weather along the line (temperature, rain or storm, wind speed, and a hunting hint) on the train card on the map.
+
+## [1.4.7] - 2026-12-03
+
+### Added
+
+- Helper loco slot (assistance or breakdown) in loco duty reports for every train, marked on the train card and the trip page.
+
+### Changed
+
+- Self-propelled trains (KRL Commuter Line, airport trains, Prameks, Feeder and KRDE) no longer show the regular loco duty form and only accept a helper loco report.
+
+## [1.4.6] - 2026-12-03
+
+### Added
+
+- Fallback device verification through Google Play Integrity for older Android 8.x devices and some ROMs, so they can still open the map and timetables.
+
+## [1.4.5] - 2026-12-03
+
+### Fixed
+
+- Origin and destination station names in the train picker of Passenger Mode.
+
+## [1.4.4] - 2026-12-03
+
+### Added
+
+- Passenger Mode (live GPS): tap "Sedang naik kereta?" on the home screen, pick or auto-detect the train you are on, and follow a real-time GPS speedometer.
+- Runs in the background with a speed notification and a Stop button; it keeps going with the screen off and stops automatically after you leave the train.
+- Optional anonymous position sharing to improve train positions on the map for other users.
+
+## [1.4.3] - 2026-12-02
+
+### Added
+
+- Ticker of active loco duty reports on the home screen; tap it for recent reports and the train's details.
+
+### Changed
+
+- Trains on double track now run on the right-hand track in their direction of travel.
+
+### Fixed
+
+- The map could not be touched when opened from the Map button on the Search or Station pages.
+
+## [1.4.2] - 2026-12-02
+
+### Changed
+
+- "Baru lewat!" reports are on the home screen and behind the megaphone button on the map; the nearest station or track is detected automatically.
+
+### Fixed
+
+- Trains stopped together at a station (such as Nagreg) no longer overlap on the same track.
+
+## [1.4.1] - 2026-12-01
+
+### Changed
+
+- "Baru lewat!" can also be reported from the lineside, level crossings or hunting spots up to 250 m from the track, not only inside a station.
+- Help and warning messages while reporting are clearer and fully in Indonesian.
+
+## [1.4.0] - 2026-12-01
+
+### Added
+
+- Station reminders: tap a destination station on a train's trip page and choose "Ingatkan" for an alarm 5, 10, 15 or 30 minutes before arrival, with an optional reminder when you are within 3 km of the station.
+- Manage active station reminders from the About page.
+- "Baru lewat!" reports: tell other users when a train actually passed a station, from the station board or trip page, within 300 m of the station.
+- Delay or on-time info from user reports on the train card and trip page; confirmed reports also adjust your station reminders.
+
 ## [1.3.2] - 2026-12-01
 
 ### Added

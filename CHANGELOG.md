@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-05
+
+### Added
+
+- Reply to messages in Railfans chat: the replied message is shown as a quote, and replies to you are marked "Membalas kamu".
+- A notification when someone replies to your message, also while the app is closed. Tapping it opens the chat.
+- The chat button on the map shows a number for replies to you and a dot for new messages.
+- A "Laporan terakhir" screen with filters for late, on time, loco duty and special trains, opened from "Lihat semua" on the home screen.
+- Train positions on the map are corrected from user reports and rider GPS, including trains making up time between stations.
+- The train card shows the estimated delay and where it comes from: reports or rider GPS.
+- Direct-APK users are told about new versions without having to open the app.
+
+### Fixed
+
+- The chat sheet no longer jumps up and down when the keyboard opens and the message list is scrolled.
+
 ## [2.0.0] - 2026-12-04
 
 ### Added

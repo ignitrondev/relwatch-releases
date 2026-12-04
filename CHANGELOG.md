@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-04
+
+### Added
+
+- Map shortcuts for KAI's operating regions: Daop 1–9 and Divre I–IV.
+- Community reports on the map: "Baru lewat" reports appear at their station, and trains whose loco was reported today get an orange ring.
+- A "Laporan terbaru" card on the home screen combining "Baru lewat" reports, loco duty and unscheduled trains.
+
+### Changed
+
+- The map shows every running train, including freight and optional trains; the train filter is removed.
+- Tidier home screen and a shorter About page, fully in Indonesian.
+
 ## [1.5.1] - 2026-12-04
 
 ### Fixed

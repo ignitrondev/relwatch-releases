@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.3] - 2026-12-04
+
+### Changed
+
+- The account moves behind an avatar in the top-right corner of the About page; tap it to sign in, sign out or delete the account.
+- A simpler Share Hunting screen: photo, train, spot and loco. Size, overlay style, label and watermark live under "Atur kartu".
+
 ## [1.5.2] - 2026-12-04
 
 ### Added

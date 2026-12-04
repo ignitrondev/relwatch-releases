@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-04
+
+### Added
+
+- Trip logbook: every Mode Penumpang ride is saved on the phone with its track on the map, distance, duration and top speed, and can be exported as GPX.
+- The trip history is included in Google backup, so it comes back after a reinstall or on a new phone.
+- Trains with Mode Penumpang riders appear LIVE on the map at their real GPS position.
+- Railfans chat has channels per Daop and Divre, including "Daop saya" from GPS, and a new layout.
+- Chat messages can carry the nearest station and Daop; only the station name is sent, never coordinates.
+- A map legend explaining the marks.
+
+### Fixed
+
+- The orange ring now marks only locos reported today; before, yesterday's reports also showed a ring with no loco in the train card.
+
 ## [1.5.3] - 2026-12-04
 
 ### Changed

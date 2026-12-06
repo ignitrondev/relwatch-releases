@@ -7,6 +7,43 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.2] - 2026-12-07
+
+### Added
+
+- When BMKG issues an earthquake alert with potential to disrupt train service (BLB), the epicenter is shown on the map with its magnitude and depth.
+
+## [2.2.1] - 2026-12-05
+
+### Changed
+
+- LIVE markers from passenger GPS move more smoothly and no longer wait for the map to finish loading.
+- When the direct connection drops, LIVE positions still update every few seconds and the train card says so.
+
+### Added
+
+- A thin line at the top of the map shows when data from the server is loading or failed to load.
+
+## [2.2.0] - 2026-12-05
+
+### Added
+
+- Tap a train that a Passenger Mode user is riding to see its LIVE speed from their GPS.
+- KLB and KAIS trains move on the map from the first sighting, toward their destination, for up to an hour after they were last seen.
+
+### Changed
+
+- The whole train now follows passenger GPS, and a stopped train no longer looks like it keeps running.
+- Train motion is more realistic: trains pick up speed gradually and slow down for curves and turnouts.
+- Late trains are no longer placed on the same station track as another train.
+- Airport trains are now yellow.
+- The home screen shows placeholders while loading.
+
+### Fixed
+
+- Train details on the map scroll, and the trip details button is always visible.
+- The bottom menu no longer disappears when returning to the app.
+
 ## [2.1.0] - 2026-12-05
 
 ### Added

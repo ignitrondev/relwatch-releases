@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-07
+
+### Added
+
+- New map style: hillshading, railway yards and street names when zoomed in.
+- 3D map: tap the 3D button or tilt the map with two fingers to see buildings and train consists in 3D, with locomotives and each car class in its own colour.
+- The 3D map can be turned off under Tentang › Aplikasi if your phone feels slow.
+
 ## [2.2.2] - 2026-12-07
 
 ### Added
